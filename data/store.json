@@ -1,10 +1,10 @@
 {
  "monthly": [
-  "01M8KJAKW2D71DCH0V9A8W26HH",
-  "01M8M0DEQA1NBH3XHDSYR06ANR",
+  "01M8KN5YDTCT5VNNYTJ8Z95VJ1",
   "01M8M0ER38BTEW2C3ABK1MPMGX",
   "01M8KHZDTB5BVQHMNNWH74VACM",
-  "01M8KN5YDTCT5VNNYTJ8Z95VJ1"
+  "01M8KJAKW2D71DCH0V9A8W26HH",
+  "01M8M0DEQA1NBH3XHDSYR06ANR"
  ],
  "shop": [
   {
@@ -218,6 +218,15 @@
    "name": "Fruity Pebbles",
    "items": [
     "01HW0WP9MG00000R4ZCT3E1QSM"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Pink Princess",
+   "items": [
+    "01H9902AVR000BVQ7MEDFXVNTG"
    ],
    "currency": "eur",
    "price": 299,
