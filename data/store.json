@@ -1,10 +1,10 @@
 {
  "monthly": [
-  "01M8KJAKW2D71DCH0V9A8W26HH",
+  "01M8M0DEQA1NBH3XHDSYR06ANR",
   "01M8KN5YDTCT5VNNYTJ8Z95VJ1",
   "01M8KHZDTB5BVQHMNNWH74VACM",
-  "01M8M0DEQA1NBH3XHDSYR06ANR",
-  "01M8M0ER38BTEW2C3ABK1MPMGX"
+  "01M8M0ER38BTEW2C3ABK1MPMGX",
+  "01M8KJAKW2D71DCH0V9A8W26HH"
  ],
  "shop": [
   {
@@ -41,15 +41,6 @@
    ],
    "currency": "eur",
    "price": 299,
-   "bundle": false
-  },
-  {
-   "name": "Decker Down",
-   "items": [
-    "01M57S0EVCG5GMMQ35C1N0GT0A"
-   ],
-   "currency": "eur",
-   "price": 999,
    "bundle": false
   },
   {
@@ -227,6 +218,51 @@
    "name": "Pink Princess",
    "items": [
     "01H9902AVR000BVQ7MEDFXVNTG"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Hidden Holly",
+   "items": [
+    "01M9RJJAH6X2ECFHZ9A4FFT813"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Hot Cocoa",
+   "items": [
+    "01M9RK37B9WQ1CPWM0CFX4G76G"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Monty Treat",
+   "items": [
+    "01M9RMY177QT3115789MBBA1XX"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Jolly Snow",
+   "items": [
+    "01M9RPX8K0P99RGBJ8SH5GBK2T"
+   ],
+   "currency": "eur",
+   "price": 299,
+   "bundle": false
+  },
+  {
+   "name": "Winter Equinox",
+   "items": [
+    "01M8CH9A9K7N394SDHYQ0T3JKQ"
    ],
    "currency": "eur",
    "price": 299,
@@ -908,6 +944,87 @@
    "bundle": false
   },
   {
+   "name": "BadSanta",
+   "items": [
+    "01MA1W9GSQNFKXF378BSW665QJ"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "CandyCane",
+   "items": [
+    "01MA1WAKBPCGPBGSGF78AP1DHB"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Mistletoe",
+   "items": [
+    "01MA1WB8B8VQ76HDX9TCRCBW3K"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Reindeer",
+   "items": [
+    "01MA1WC481BF2XHNXS75H8PEZ4"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Santa",
+   "items": [
+    "01MA1WCVFCK5M1H58X2SNXSEC7"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Snowman",
+   "items": [
+    "01MA1WDG5GNPG0D3ZNQ06NXHNX"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Stocking",
+   "items": [
+    "01MA1WE1CZ5KDG10SRDXGCYTAK"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "DrunkSanta",
+   "items": [
+    "01MA1WXTS5348MP422M6SMZAEA"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
+   "name": "Swag Santa",
+   "items": [
+    "01MA2D72HW5F0B1FFR0HW6W2T7"
+   ],
+   "currency": "eur",
+   "price": 499,
+   "bundle": false
+  },
+  {
    "name": "Miami Vibes Bundle",
    "items": [
     "01M7Q2BQ0N7RPM39WYENAEGAWC",
@@ -915,6 +1032,16 @@
    ],
    "currency": "eur",
    "price": 1499,
+   "bundle": true
+  },
+  {
+   "name": "Aurora Borealis Bundle",
+   "items": [
+    "01MA2SSX62QB6C4Y6TD2TTKG7T",
+    "01M9X3MFZ0XY4EFZ2RW2NN80S5"
+   ],
+   "currency": "eur",
+   "price": 799,
    "bundle": true
   }
  ],
