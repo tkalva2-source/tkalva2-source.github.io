@@ -1,8 +1,8 @@
 {
  "source": "PotatBotat via 7database.com",
  "paints": {
-  "users": 73025,
-  "updated": "2026-12-20 07:21:12",
+  "users": 73034,
+  "updated": "2026-12-20 13:21:39",
   "items": {
    "01GPF2WSER00027RY0HK5QCJAC": [
     24885,
@@ -18,15 +18,15 @@
    ],
    "01M6Y0PZ1QBW9XJ30HHRARBHD6": [
     6577,
-    1098
+    1100
    ],
    "01M19D4SHRVM6MWQ4PJB9TG97T": [
     24800,
-    1019
+    1018
    ],
    "01M66TXW8TR5M8610W4NRS4ZEH": [
     26677,
-    904
+    905
    ],
    "01JFT4J2JGF3CQWCG7XGZ4KGTR": [
     15753,
@@ -34,7 +34,7 @@
    ],
    "01M7NKZ2TJB5RS1N4CZHJSXCKT": [
     2131,
-    874
+    872
    ],
    "01JT1KJ447G4S5MWH0G0V9J7DQ": [
     16810,
@@ -50,11 +50,11 @@
    ],
    "01KW7H0JWNJB13QMYWX7388149": [
     23047,
-    730
+    729
    ],
    "01M9X3MFZ0XY4EFZ2RW2NN80S5": [
     1150,
-    717
+    727
    ],
    "01JQM68WYPTC7PFSE1QZKGWSTX": [
     16476,
@@ -66,7 +66,7 @@
    ],
    "01KG85VVBYG9KRKFME5E6GACB0": [
     20846,
-    685
+    686
    ],
    "01JYYBEVCT9EE970DYER96SP50": [
     17621,
@@ -94,11 +94,11 @@
    ],
    "01JDMGP7HXT3TVB29MSYPTYCZ4": [
     15548,
-    574
+    575
    ],
    "01KG85YVKV7YPFC98TMTB8QD1F": [
     20846,
-    572
+    570
    ],
    "01JFT3XH5K2J697HHASR93R32R": [
     15954,
@@ -106,7 +106,7 @@
    ],
    "01K3ZXCM4S71MQ15Q5A3VPM9ZR": [
     18133,
-    517
+    516
    ],
    "01KMVHRGY2PX88R5TDK354RW33": [
     21785,
@@ -146,11 +146,11 @@
    ],
    "01M5Z51FCJMP5SR1N0Q9M27XRT": [
     1385,
-    420
+    419
    ],
    "01JFQV4W300XYMWDJW7E1TVY34": [
     1275,
-    410
+    409
    ],
    "01K1BPH75HG2B1P7RF4TQ8VG51": [
     18182,
@@ -206,11 +206,11 @@
    ],
    "01J5RNC5N80001EVC269JT9JJG": [
     575,
-    329
+    328
    ],
    "01G9DJJ40G00044BJY7M3198HC": [
     4890,
-    329
+    328
    ],
    "01J6M2TGG0000F98ZYBBPBF3W8": [
     13109,
@@ -246,7 +246,7 @@
    ],
    "01GNQWJXE00002EWZQD7W8EJMS": [
     5859,
-    288
+    289
    ],
    "01JB02BWCFNT0P5ZRQPT5KQMM6": [
     14018,
@@ -258,7 +258,7 @@
    ],
    "01M19D65G68Z3FGNQP0PGQ3GT6": [
     24800,
-    279
+    280
    ],
    "01M3QBE8ZZAC1WF3CR4RNGGQVX": [
     25803,
@@ -270,7 +270,7 @@
    ],
    "01M66TYCCW1KJHERVT03TXTXDN": [
     26677,
-    273
+    274
    ],
    "01KDP2BCYQH80NJRS84B0CV4DF": [
     20570,
@@ -286,7 +286,7 @@
    ],
    "01M8KN5YDTCT5VNNYTJ8Z95VJ1": [
     29271,
-    249
+    251
    ],
    "01H9902AVR000BVQ7MEDFXVNTG": [
     9433,
@@ -294,7 +294,7 @@
    ],
    "01KNA91M442MJHKC3RR4WFFFXZ": [
     1279,
-    240
+    239
    ],
    "01KC2M1QNZ1Q1E47KPM14VSERH": [
     467,
@@ -314,7 +314,7 @@
    ],
    "01GF9VYRWR00085WMXZZDT51QQ": [
     4850,
-    227
+    229
    ],
    "01KSWWQGADNZAA4S0JKBZXSFP9": [
     22333,
@@ -322,7 +322,7 @@
    ],
    "01M76WERH4C0CN7CY7M8SX2HFV": [
     737,
-    225
+    224
    ],
    "01M8M0DEQA1NBH3XHDSYR06ANR": [
     29271,
@@ -362,7 +362,7 @@
    ],
    "01MA0HMV8FBGH87CBCG4EHGNJF": [
     206,
-    188
+    187
    ],
    "01HGV83AY80000421YCKFBCF2F": [
     2004,
@@ -384,16 +384,16 @@
     1466,
     181
    ],
+   "01M8KHZDTB5BVQHMNNWH74VACM": [
+    29271,
+    180
+   ],
    "01M3QBDT5898F5FE44393ADKQ2": [
     25803,
     180
    ],
    "01GR7C51QR000CT0EJ9JCPKQS2": [
     5808,
-    179
-   ],
-   "01M8KHZDTB5BVQHMNNWH74VACM": [
-    29271,
     179
    ],
    "01KW7G4C5PGX30FFDBRXDNSY07": [
@@ -412,12 +412,12 @@
     12005,
     169
    ],
-   "01HY81X0XG0003K02JFQ570E0D": [
-    12207,
-    168
-   ],
    "01H0V773SR0007779TR98GJMB2": [
     7683,
+    169
+   ],
+   "01HY81X0XG0003K02JFQ570E0D": [
+    12207,
     168
    ],
    "01GAX1VYGR0008XZPNGX08N5N1": [
@@ -482,7 +482,7 @@
    ],
    "01M3QBE4EMJZJQ558B9XTYKH4A": [
     25803,
-    144
+    143
    ],
    "01K7CH0WS6ZHJ8N8BY1MEA17DJ": [
     797,
@@ -526,7 +526,7 @@
    ],
    "01GARDXEKR000CF5VE4SFXSVHS": [
     4673,
-    125
+    126
    ],
    "01JWHCG48FEBNPABPYCZQ5XHYV": [
     16860,
@@ -588,10 +588,6 @@
     238,
     102
    ],
-   "01M57S0EVCG5GMMQ35C1N0GT0A": [
-    769,
-    102
-   ],
    "01H9K7QT0R0002HW4KQ824X53V": [
     827,
     102
@@ -599,6 +595,10 @@
    "01HNBD096G0006MJ9E5DCB18T0": [
     10772,
     102
+   ],
+   "01M57S0EVCG5GMMQ35C1N0GT0A": [
+    769,
+    101
    ],
    "01H9903SQR000BVQ7MEDFXVNTJ": [
     9319,
@@ -702,7 +702,7 @@
    ],
    "01KSKJ7YSBNE4YVC0M8W29KAVJ": [
     22333,
-    85
+    84
    ],
    "01J8WHNRD0000C93G7AYMMPCRD": [
     13693,
@@ -784,6 +784,10 @@
     2170,
     71
    ],
+   "01M7XEHD9JD68EBFK06HX8AF5D": [
+    113,
+    71
+   ],
    "01HBP55CC80006KBA68P5WR7XE": [
     9676,
     71
@@ -796,13 +800,9 @@
     15954,
     70
    ],
-   "01M7XEHD9JD68EBFK06HX8AF5D": [
-    113,
-    70
-   ],
    "01M5CDANMW5HWQG8NA5TRBJFZ3": [
     1592,
-    70
+    69
    ],
    "01KJC6HFRW7SXNVEX17QG57CTT": [
     21200,
@@ -938,7 +938,7 @@
    ],
    "01M9RJJAH6X2ECFHZ9A4FFT813": [
     166,
-    51
+    52
    ],
    "01JHBHPGJKBHT5JR1C1KFRXZ6Z": [
     247,
@@ -1100,10 +1100,6 @@
     12497,
     31
    ],
-   "01M5WGRMJC6G105JNZX0PNZ54D": [
-    313,
-    31
-   ],
    "01GKKNQEBR0000GT880ZAX3QT6": [
     10567,
     31
@@ -1130,6 +1126,10 @@
    ],
    "01HQTHM7EG0007V5J7WCNKN30P": [
     11053,
+    30
+   ],
+   "01M5WGRMJC6G105JNZX0PNZ54D": [
+    313,
     30
    ],
    "01M5CCYTMTHPTY5MKM3YBYN3PY": [
@@ -1623,16 +1623,16 @@
   }
  },
  "badges": {
-  "users": 49219,
-  "updated": "2026-12-20 07:21:12",
+  "users": 49226,
+  "updated": "2026-12-20 13:21:39",
   "items": {
    "01GAF8RWW8000E8VNG1S1RMTBA": [
     30010,
-    8256
+    8253
    ],
    "01GAF994D8000E8VNG1S1RMTBC": [
     26856,
-    3479
+    3480
    ],
    "01KYQHQ7FVRR3X4S0F2KG74207": [
     5983,
@@ -1640,15 +1640,15 @@
    ],
    "01GAF9BTB8000E8VNG1S1RMTBD": [
     24275,
-    2583
+    2584
    ],
    "01GAF9E5HG000E8VNG1S1RMTBE": [
     22272,
-    2061
+    2060
    ],
    "01M6Y1Z77V64TT3K871BPKWAQM": [
     6583,
-    2014
+    2018
    ],
    "01GAF95ZTG000E8VNG1S1RMTBB": [
     28160,
@@ -1700,7 +1700,7 @@
    ],
    "01M7Q2BQ0N7RPM39WYENAEGAWC": [
     2131,
-    754
+    752
    ],
    "01JAT9B20KQK8DK8FT13XV83YC": [
     9538,
@@ -1708,11 +1708,11 @@
    ],
    "01K7C9D55TY03E1SV9W4YF3VX1": [
     2301,
-    716
+    715
    ],
    "01MA2SSX62QB6C4Y6TD2TTKG7T": [
     1150,
-    627
+    633
    ],
    "01JAT9BH1BBRB8Q45AJVVND54R": [
     7002,
@@ -1736,7 +1736,7 @@
    ],
    "01K4AM485ZQ49E3Q9GX8G60KFH": [
     4419,
-    417
+    416
    ],
    "01M5YSQB8TANE5B8VJ1FXCHSP1": [
     1385,
@@ -1748,7 +1748,7 @@
    ],
    "01M32DMVBEA9GK53DSQ4HS16R5": [
     1591,
-    324
+    323
    ],
    "01K4AMDYXT0YV9Q7XXM8C5TG9S": [
     3370,
@@ -1768,7 +1768,7 @@
    ],
    "01KMRP6RSZHBZ8R0JAZK6A8EPA": [
     1283,
-    226
+    227
    ],
    "01KTXY7KWQ2RPR18Y5YMNPBVNR": [
     806,
@@ -1776,11 +1776,11 @@
    ],
    "01K7C9FGTXV4EBRV6K4H1ZTECK": [
     908,
-    175
+    176
    ],
    "01JF2VMDBWMZDXZKF4D33VM2S8": [
     299,
-    143
+    144
    ],
    "01KH9H6MEQMRS1N2S3HT3TJ9JQ": [
     859,
@@ -1796,7 +1796,7 @@
    ],
    "01KCEQKHXY2WYWAQZM0QHQXRQ5": [
     874,
-    112
+    113
    ],
    "01M506V540GAK3E1Z9G5FW0RQA": [
     339,
@@ -1834,12 +1834,12 @@
     1171,
     77
    ],
-   "01JS46RMAJ4ZHAPZWW5VHVZKD7": [
-    819,
-    76
-   ],
    "01JM3F4N2Y65KKHDGWDEDFTJNA": [
     585,
+    77
+   ],
+   "01JS46RMAJ4ZHAPZWW5VHVZKD7": [
+    819,
     76
    ],
    "01KTVDQ1939VN1GVN0ZE7XAV0H": [
@@ -1854,17 +1854,17 @@
     248,
     71
    ],
-   "01GAFGTXQ0000E8VNG1S1RMTC4": [
-    237,
-    70
-   ],
    "01KVAAZDKB0ME583PYG0GVGC42": [
     234,
     69
    ],
+   "01GAFGTXQ0000E8VNG1S1RMTC4": [
+    237,
+    69
+   ],
    "01KV1CVJFZ3064N4NP7A4R8GAX": [
     383,
-    67
+    68
    ],
    "01M506VNSGKBR04Q3002HN57YK": [
     196,
@@ -1912,7 +1912,7 @@
    ],
    "01JFQTX2N45DSA992YKT3143VT": [
     425,
-    44
+    43
    ],
    "01JJQEENE6CJ6KR70CBCF39ACN": [
     117,
@@ -1952,7 +1952,7 @@
    ],
    "01MA1WXTS5348MP422M6SMZAEA": [
     63,
-    27
+    28
    ],
    "01JJJ74CRHZBRMCM8F4Y2WBN6R": [
     28,
@@ -1966,10 +1966,6 @@
     78,
     27
    ],
-   "01M506TE20DSDHK6TKMW0XM6AG": [
-    114,
-    26
-   ],
    "01KV1CRP16YQ1Y6M84QV7CBYGZ": [
     136,
     26
@@ -1980,6 +1976,10 @@
    ],
    "01KV7SBMZ8TKWQ9FANE5WWY1YK": [
     98,
+    25
+   ],
+   "01M506TE20DSDHK6TKMW0XM6AG": [
+    114,
     25
    ],
    "01GAFARYP0000E8VNG1S1RMTBJ": [
