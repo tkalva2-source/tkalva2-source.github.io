@@ -1,10 +1,10 @@
 {
  "monthly": [
   "01M8KHZDTB5BVQHMNNWH74VACM",
-  "01M8M0ER38BTEW2C3ABK1MPMGX",
-  "01M8KJAKW2D71DCH0V9A8W26HH",
   "01M8M0DEQA1NBH3XHDSYR06ANR",
-  "01M8KN5YDTCT5VNNYTJ8Z95VJ1"
+  "01M8KJAKW2D71DCH0V9A8W26HH",
+  "01M8KN5YDTCT5VNNYTJ8Z95VJ1",
+  "01M8M0ER38BTEW2C3ABK1MPMGX"
  ],
  "shop": [
   {
@@ -266,42 +266,6 @@
    ],
    "currency": "eur",
    "price": 299,
-   "bundle": false
-  },
-  {
-   "name": "Sky Pops",
-   "items": [
-    "01MB3C510B6X23QXNQFJCJ3GHY"
-   ],
-   "currency": "eur",
-   "price": 499,
-   "bundle": false
-  },
-  {
-   "name": "Champagne Stripes Z",
-   "items": [
-    "01MB1301HRBF1KYXD5YT0T7D5F"
-   ],
-   "currency": "eur",
-   "price": 499,
-   "bundle": false
-  },
-  {
-   "name": "Metallic Snow Z",
-   "items": [
-    "01MB130P2E102F4Q3D5Q5RZVC7"
-   ],
-   "currency": "eur",
-   "price": 499,
-   "bundle": false
-  },
-  {
-   "name": "Midnight Countdown Z",
-   "items": [
-    "01MB1319HM6HPEZQ84XA682J6Z"
-   ],
-   "currency": "eur",
-   "price": 499,
    "bundle": false
   },
   {
@@ -1061,38 +1025,10 @@
    "bundle": false
   },
   {
-   "name": "Midnight Celebration",
+   "name": "Aurora Borealis Bundle",
    "items": [
-    "01MB37DAC8RBFJRQFTN7D46DM4"
-   ],
-   "currency": "eur",
-   "price": 499,
-   "bundle": false
-  },
-  {
-   "name": "Star Shine",
-   "items": [
-    "01MB3AGGA3Y7E3G8GXQ5F0KPES"
-   ],
-   "currency": "eur",
-   "price": 499,
-   "bundle": false
-  },
-  {
-   "name": "Miami Vibes Bundle",
-   "items": [
-    "01M7Q2BQ0N7RPM39WYENAEGAWC",
-    "01M7NKZ2TJB5RS1N4CZHJSXCKT"
-   ],
-   "currency": "eur",
-   "price": 1499,
-   "bundle": true
-  },
-  {
-   "name": "New years 2027",
-   "items": [
-    "01MB3AC60N92F88R673QZK174M",
-    "01MB3AAJT4F6X73TA6A7R65QDP"
+    "01MA2SSX62QB6C4Y6TD2TTKG7T",
+    "01M9X3MFZ0XY4EFZ2RW2NN80S5"
    ],
    "currency": "eur",
    "price": 799,
